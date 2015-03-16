@@ -26,7 +26,7 @@ BlueCove provides an implementation of the JSR 82. Applications should use API d
   * Linux with BlueZ Bluetooth stack
   * A Bluetooth device supported by the WIDCOMM, BlueSoleil or Microsoft bluetooth stack
   * Java 1.1 or newer for the binary execution, Java 1.4 or newer to compile.
-  * Another Bluetooth device to communicate with. See [Complete list of the JSR-82 compliant phones](http://code.google.com/p/bluecove/wiki/phones)
+  * Another Bluetooth device to communicate with. See [[Complete list of the JSR-82 compliant phones|phones]]
 
 ## Limitations ##
 
@@ -40,7 +40,7 @@ stack is not available on other operating systems.
 If someone writes code to support another stack and/or operating system, it will be considered for
 inclusion. TOSHIBA on Win32 and BlueZ using D-Bus are wellcome!
 
-For more limitations details see stacks.txt or [BlueCove supported stacks](http://code.google.com/p/bluecove/wiki/stacks).
+For more limitations details see stacks.txt or [[BlueCove supported stacks|stacks]].
 
 ## License ##
 
@@ -219,7 +219,7 @@ On Mac OS X
 
 > Ant or maven2 are used as the build tool for java.
 
-  * [Download](http://code.google.com/p/bluecove/downloads/list) BlueCove source release
+  * [Download](../../releases) BlueCove source release
   * Unzip the source
   * Run `ant` or `mvn`
   * When using maven native Dlls are build as well
