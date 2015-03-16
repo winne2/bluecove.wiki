@@ -4,9 +4,9 @@
 
 **Where can I get help or support?**
 
-> [Discussions questions and support here @ Goolge Groups: bluecove-users](http://groups.google.com/group/bluecove-users/)
+> [Discussions questions and support here @ Google Groups: bluecove-users](http://groups.google.com/group/bluecove-users/)
 
-> [Defects (bugs) should be submitted here @ Issues](http://code.google.com/p/bluecove/issues/list)
+> [Defects (bugs) should be submitted here @ Issues](../../issues)
 
 > We also offer [Paid Services and technical support for the project](http://sourceforge.net/services/project_services.php?project_id=114020)
 
