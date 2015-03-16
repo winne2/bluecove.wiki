@@ -26,7 +26,7 @@
 **2.1.0 released 2008-12-25**
 
 > 2008-11-19
-  * Drop dual stack support on Windows XP in favor of Broadcom BTW Stack 5.5 and 6.1. See http://code.google.com/p/bluecove/wiki/stacks for more information
+  * Drop dual stack support on Windows XP in favor of Broadcom BTW Stack 5.5 and 6.1. See [[stacks]] for more information
   * bluecove-gpl binary build compatibility with BlueZ v3 and BlueZ v4
   * Tested for JSR-82 1.1.1 compatibility.
   * OBEX Authenticator for PUT, GET, and SET PATH operations
